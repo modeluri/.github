@@ -16,7 +16,8 @@ model:alibaba/text/core-open/35b-a3b/mxfp4@local
 ```
 
 - **Site:** [modeluri.org](https://modeluri.org)
-- **Specification:** [working draft 0.2.0](https://github.com/modeluri/spec/blob/main/SPEC.md)
+- **MCP server (remote, no auth):** `https://modeluri.org/mcp`
+- **Specification:** [working draft 0.3.0](https://github.com/modeluri/spec/blob/main/SPEC.md)
 - **Updates:** [@modeluri](https://x.com/modeluri) · `admin@modeluri.org`
 
 ## Repository
@@ -26,9 +27,9 @@ model:alibaba/text/core-open/35b-a3b/mxfp4@local
 Everything that makes up the working draft:
 
 - [`SPEC.md`](https://github.com/modeluri/spec/blob/main/SPEC.md) — grammar, reference regex, tier scale, rules and open questions
-- [`registry.json`](https://github.com/modeluri/spec/blob/main/registry.json) — seed registry built from [models.dev](https://models.dev) (426 models across 66 publishers)
+- [`registry.json`](https://github.com/modeluri/spec/blob/main/registry.json) — seed registry built from [models.dev](https://models.dev) and a local supplement (485 models across 70 publishers)
 - [`incompatible.json`](https://github.com/modeluri/spec/blob/main/incompatible.json) — catalogue entries that do not fit the standard, with reasons
-- [`cli/model-uri.mjs`](https://github.com/modeluri/spec/blob/main/cli/model-uri.mjs) — zero-dependency Node/Bun resolver and test suite
+- [`cli/model-uri.mjs`](https://github.com/modeluri/spec/blob/main/cli/model-uri.mjs) & [`cli/mcp.mjs`](https://github.com/modeluri/spec/blob/main/cli/mcp.mjs) — zero-dependency Node/Bun resolver, local MCP server and test suite
 - [`aliases/litellm.yaml`](https://github.com/modeluri/spec/blob/main/aliases/litellm.yaml) — generated [LiteLLM](https://docs.litellm.ai) proxy aliases
 - [`SIGNATORIES.md`](https://github.com/modeluri/spec/blob/main/SIGNATORIES.md) — people and organisations backing the moratorium
 
