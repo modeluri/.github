@@ -27,7 +27,7 @@ model:alibaba/text/core-open/35b-a3b/mxfp4@local
 Everything that makes up the working draft:
 
 - [`SPEC.md`](https://github.com/modeluri/spec/blob/main/SPEC.md) — grammar, reference regex, tier scale, rules and open questions
-- [`registry.json`](https://github.com/modeluri/spec/blob/main/registry.json) — seed registry built from [models.dev](https://models.dev) and a local supplement (631 models across 72 publishers)
+- [`registry.json`](https://github.com/modeluri/spec/blob/main/registry.json) — seed registry built from [models.dev](https://models.dev) and a local supplement (656 models across 72 publishers)
 - [`incompatible.json`](https://github.com/modeluri/spec/blob/main/incompatible.json) — catalogue entries that do not fit the standard, with reasons
 - [`cli/model-uri.mjs`](https://github.com/modeluri/spec/blob/main/cli/model-uri.mjs) & [`cli/mcp.mjs`](https://github.com/modeluri/spec/blob/main/cli/mcp.mjs) — zero-dependency Node/Bun resolver, local MCP server and test suite
 - [`aliases/litellm.yaml`](https://github.com/modeluri/spec/blob/main/aliases/litellm.yaml) — generated [LiteLLM](https://docs.litellm.ai) proxy aliases
