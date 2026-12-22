@@ -11,7 +11,7 @@ model:anthropic/text/core
 Each line is that publisher's everyday default — today and after the next launch. Add a version to pin a release, a suffix for specialisation, access or licence, and `@host` for where it runs:
 
 ```text
-model:anthropic/text/core:5.5@bedrock
+model:anthropic/text/core:5.6@bedrock
 model:alibaba/text/core-open/35b-a3b/mxfp4@local
 ```
 
@@ -27,7 +27,7 @@ model:alibaba/text/core-open/35b-a3b/mxfp4@local
 Everything that makes up the working draft:
 
 - [`SPEC.md`](https://github.com/modeluri/spec/blob/main/SPEC.md) — grammar, reference regex, tier scale, rules and open questions
-- [`registry.json`](https://github.com/modeluri/spec/blob/main/registry.json) — seed registry built from [models.dev](https://models.dev) and a local supplement (807 models across 103 publishers)
+- [`registry.json`](https://github.com/modeluri/spec/blob/main/registry.json) — seed registry built from [models.dev](https://models.dev) and a local supplement (815 models across 103 publishers)
 - [`incompatible.json`](https://github.com/modeluri/spec/blob/main/incompatible.json) — catalogue entries that do not fit the standard, with reasons
 - [`cli/model-uri.mjs`](https://github.com/modeluri/spec/blob/main/cli/model-uri.mjs) & [`cli/mcp.mjs`](https://github.com/modeluri/spec/blob/main/cli/mcp.mjs) — zero-dependency Node/Bun resolver, local MCP server and test suite
 - [`aliases/litellm.yaml`](https://github.com/modeluri/spec/blob/main/aliases/litellm.yaml) — generated [LiteLLM](https://docs.litellm.ai) proxy aliases
